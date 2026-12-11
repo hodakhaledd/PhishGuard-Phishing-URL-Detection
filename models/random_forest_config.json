@@ -1,0 +1,32 @@
+{
+    "model": "Random Forest",
+    "n_estimators": 200,
+    "max_depth": 20,
+    "min_samples_leaf": 4,
+    "min_samples_split": 5,
+    "max_features": "sqrt",
+    "best_f1_threshold": 0.69,
+    "low_far_threshold": 0.8,
+    "feature_names": [
+        "url_length",
+        "domain_length",
+        "path_length",
+        "query_length",
+        "num_dots",
+        "num_hyphens",
+        "num_digits",
+        "num_slashes",
+        "num_at",
+        "num_question",
+        "num_equal",
+        "num_percent",
+        "num_ampersand",
+        "num_underscore",
+        "digit_ratio",
+        "special_char_ratio",
+        "has_ip",
+        "num_subdomains",
+        "suspicious_keywords",
+        "entropy"
+    ]
+}

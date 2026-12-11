@@ -1,0 +1,10 @@
+{
+    "model": "Character BiLSTM",
+    "max_len": 160,
+    "embedding_dim": 16,
+    "hidden_size": 32,
+    "vocab_size": 259,
+    "threshold": 0.56,
+    "training_time": 820.0092625,
+    "best_checkpoint_epoch": 1
+}

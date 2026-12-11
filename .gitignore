@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
+data/raw/
+data/processed/
+data/combined/*.csv
+data/features/*.csv
+
+# Trained models
+models/*.pt
+models/*.pth
+models/*.joblib
+
+# Temporary files
+*.log
+*.tmp
+
+# Secrets
+.env
+secrets.json

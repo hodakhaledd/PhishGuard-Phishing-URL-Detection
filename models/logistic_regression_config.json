@@ -1,0 +1,33 @@
+{
+    "model": "Logistic Regression",
+    "C": 10.0,
+    "threshold": 0.52,
+    "low_far_threshold": 0.75,
+    "training_time_seconds": 1.2061609999946086,
+    "feature_names": [
+        "url_length",
+        "domain_length",
+        "path_length",
+        "query_length",
+        "num_dots",
+        "num_hyphens",
+        "num_digits",
+        "num_slashes",
+        "num_at",
+        "num_question",
+        "num_equal",
+        "num_percent",
+        "num_ampersand",
+        "num_underscore",
+        "digit_ratio",
+        "special_char_ratio",
+        "has_ip",
+        "num_subdomains",
+        "suspicious_keywords",
+        "entropy"
+    ],
+    "label_mapping": {
+        "0": "Legitimate",
+        "1": "Phishing"
+    }
+}

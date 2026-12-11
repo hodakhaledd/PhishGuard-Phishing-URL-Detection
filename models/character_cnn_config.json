@@ -1,0 +1,10 @@
+{
+    "model": "Character CNN",
+    "max_len": 200,
+    "embedding_dim": 16,
+    "filters": 32,
+    "vocab_size": 259,
+    "threshold": 0.5,
+    "training_time": 503.46011480000016,
+    "feature_type": "Character-level URL encoding"
+}
