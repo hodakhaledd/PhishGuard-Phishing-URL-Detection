@@ -1,0 +1,24 @@
+{
+  "model": "expanded_text_cnn_full",
+  "threshold": 0.44757812006453573,
+  "components": [
+    {
+      "name": "expanded",
+      "file": "expanded.joblib",
+      "weight": 1.0,
+      "sha256": "983ef481eb2be9d640113419505cc47e0780d64596c2baf5fe03645cb8536d70"
+    },
+    {
+      "name": "text",
+      "file": "text.joblib",
+      "weight": 1.0,
+      "sha256": "3bc0a1df2b61ff572e7d1a6098ca0bcbb0d549b5a9f34b92b7291e021061e520"
+    },
+    {
+      "name": "cnn_full",
+      "file": "character_cnn_521k.pt",
+      "weight": 1.0,
+      "sha256": "287e1cb176eda2005598c15618892984dfa9a69f44d08bba0aacb1c4604cac7c"
+    }
+  ]
+}
